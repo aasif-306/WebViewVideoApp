@@ -24,9 +24,7 @@ src/
 │   ├── WebViewScreen.js      # Main WebView with notification triggers
 │   └── VideoPlayerScreen.js  # HLS video player with controls
 ├── navigation/
-│   └── AppNavigator.js       # Navigation stack configuration
-└── utils/
-    └── constants.js          # App constants and configurations
+    └── AppNavigator.js       # Navigation stack configuration
 
 Core Features Implementation
 
